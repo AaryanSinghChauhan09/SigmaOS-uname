@@ -1,0 +1,31 @@
+# AGENTS.md — SigmaOS-uname
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy --all-targets -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+- Fidelity target: byte-identical observable behaviour vs the reference
+  tool where applicable.
+
+## Component notes
+
+- uname(1)-compatible system information printer: faithful port of GNU
+  coreutils uname — utsname(2) fields, -p/-i processor/platform
+  resolution (machine fallback on Linux, matching the reference build),
+  -a expansion with unknown-element omission, permuting getopt_long
+  with unique-prefix abbreviation/ambiguity diagnostics, obsolescent
+  --sysname/--release aliases, locale-aware quote() for the
+  extra-operand error.

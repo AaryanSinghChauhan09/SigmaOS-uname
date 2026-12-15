@@ -1,0 +1,24 @@
+[package]
+name = "sigmaos-uname"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "uname(1)-compatible system information printer"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-uname"
+license = "GPL-3.0-or-later"
+keywords = ["sigmaos", "os", "system-info"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_uname"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "uname"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"

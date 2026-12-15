@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-uname"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "uname(1)-compatible system information printer"
+upstream = []
+
+[contract]
+provides = ["uname"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "12 integration tests; 52/52 differential cases byte-identical vs GNU uname 9.4"
+next_milestone = "Maintained"
