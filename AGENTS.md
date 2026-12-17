@@ -29,3 +29,7 @@ cargo fmt --check
   with unique-prefix abbreviation/ambiguity diagnostics, obsolescent
   --sysname/--release aliases, locale-aware quote() for the
   extra-operand error.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-uname-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
