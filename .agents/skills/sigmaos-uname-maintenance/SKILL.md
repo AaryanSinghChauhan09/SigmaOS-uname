@@ -1,6 +1,6 @@
 ---
 name: sigmaos-uname-maintenance
-description: Maintain SigmaOS-uname (system): uname(1)-compatible system information printer
+description: "Maintain SigmaOS-uname (system): uname(1)-compatible system information printer"
 ---
 
 # SigmaOS-uname Maintenance & Parity Skill
