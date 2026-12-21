@@ -6,13 +6,22 @@
 - **Tests:** `tests/` present
 - **Provides:** `uname`
 
-## Next milestone
-
-Maintained
-
 ## Test evidence
 
 12 integration tests; 52/52 differential cases byte-identical vs GNU uname 9.4
+
+## Quick start
+
+```sh
+cargo build --release
+cargo run --release --
+# or install: cargo install --path .
+```
+
+## What's next
+
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
 
