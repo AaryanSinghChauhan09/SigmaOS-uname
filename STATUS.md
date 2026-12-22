@@ -16,7 +16,7 @@
 
 ## Contract
 
-- Provides: `uname`
+- Provides:  `uname`
 - Depends on: —
 - Interconnect hook: `tools-sigmaos.sh`
 
