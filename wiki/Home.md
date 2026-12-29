@@ -1,15 +1,22 @@
-# SigmaOS-uname Wiki
+# SigmaOS-uname
 
-Welcome to the SigmaOS-uname documentation.
+uname(1)-compatible system information printer
 
-uname(1)-compatible system information printer.
+## Overview
+
+`SigmaOS-uname` — uname(1)-compatible system information printer. It follows the fleet-wide
+engineering principles: single responsibility, fail-fast errors, secure
+defaults, AAA-tested code, and SigmaOS identity only.
+
+## Component Contract
+
+See `COMPONENT.toml` for the machine-readable contract (`provides`,
+`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
 
 ## Pages
 
-- [uname_Wiki](uname_Wiki.md)
+- [uname_Wiki](uname_Wiki.md) — component details and verification
 
-## Quick links
+## See Also
 
-- [README](../README.md) — quick-start and usage
-- [COMPONENT.toml](../COMPONENT.toml) — SigmaOS component metadata
-- [STATUS.md](../STATUS.md) — component status and agent notes
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
