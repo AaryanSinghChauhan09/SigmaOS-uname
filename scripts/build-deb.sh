@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: uname(1)-compatible system information printer
- uname(1)-compatible system information printer
+ SigmaOS component: uname(1)-compatible system information printer
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
