@@ -1,6 +1,7 @@
 ## SigmaOS-uname
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-uname — Development Plan
 - [uname_Wiki](uname_Wiki.md) — SigmaOS-uname Component Wiki
 
 ## Fleet
