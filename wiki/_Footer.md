@@ -1,0 +1,1 @@
+**SigmaOS-uname** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-uname) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-uname/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
